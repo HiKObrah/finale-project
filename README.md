@@ -43,3 +43,5 @@ W3Schools - Classes: https://www.w3schools.com/java/java_classes.asp
 Minggu 14: Constructor & Encapsulation
 W3Schools - Constructors: https://www.w3schools.com/java/java_constructors.asp
 W3Schools - Encapsulation: https://www.w3schools.com/java/java_encapsulation.asp
+
+Sistem manajemen perpustakaan sederhana : https://onecompiler.com/java/44axtu5g7
